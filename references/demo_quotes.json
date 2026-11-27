@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "disclaimer": "本结果来自虚构演示数据，仅供黑客松演示，不构成真实交易报价。",
+    "currency": "CNY",
+    "updated": "2026-11-27"
+  },
+  "models": {
+    "华为 WATCH GT 5": {
+      "aliases": ["GT5", "华为GT5", "watch gt 5"],
+      "conditions": {
+        "仅拆未激活": { "buyLow": 850, "buyHigh": 950, "profitRef": 120, "risk": "需核实未激活状态、配件与购买凭证齐全。" },
+        "靓机": { "buyLow": 700, "buyHigh": 800, "profitRef": 110, "risk": "检查屏幕细微划痕与表带磨损。" },
+        "小花": { "buyLow": 550, "buyHigh": 650, "profitRef": 100, "risk": "有明显使用痕迹，重点看边框磕碰与电池健康。" },
+        "大花": { "buyLow": 380, "buyHigh": 480, "profitRef": 90, "risk": "重度磨损，需逐项确认功能正常再收。" }
+      }
+    },
+    "华为 WATCH GT 4": {
+      "aliases": ["GT4", "华为GT4", "watch gt 4"],
+      "conditions": {
+        "仅拆未激活": { "buyLow": 600, "buyHigh": 700, "profitRef": 100, "risk": "需核实未激活状态与配件齐全。" },
+        "靓机": { "buyLow": 480, "buyHigh": 560, "profitRef": 90, "risk": "检查屏幕划痕与充电触点氧化。" },
+        "小花": { "buyLow": 360, "buyHigh": 440, "profitRef": 80, "risk": "注意表壳磕碰与续航衰减。" },
+        "大花": { "buyLow": 240, "buyHigh": 320, "profitRef": 70, "risk": "重磨损，确认心率、定位等功能正常。" }
+      }
+    },
+    "Apple Watch Series 9": {
+      "aliases": ["S9", "苹果S9", "apple watch s9"],
+      "conditions": {
+        "仅拆未激活": { "buyLow": 1500, "buyHigh": 1650, "profitRef": 150, "risk": "必须确认已退出 Apple ID、无激活锁。" },
+        "靓机": { "buyLow": 1200, "buyHigh": 1350, "profitRef": 130, "risk": "检查屏幕划痕与电池健康度。" },
+        "小花": { "buyLow": 950, "buyHigh": 1100, "profitRef": 110, "risk": "注意铝壳磕碰与表带更换成本。" },
+        "大花": { "buyLow": 650, "buyHigh": 800, "profitRef": 90, "risk": "重磨损，确认无拆修、无ID锁。" }
+      }
+    }
+  }
+}
