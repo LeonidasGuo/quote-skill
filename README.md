@@ -19,3 +19,7 @@ OpenClaw second-hand device quoting Skill — fictional demo data only.
 - 不接入实时行情，不抓取真实回收平台数据。
 - 真实价目、客户资料、合作方信息及业务底线不得进入本仓库。
 - GitHub 令牌、API Key、密码、验证码及其他凭据不得进入本仓库。
+
+## 总定位
+
+让 Agent 负责理解，让规则负责报价；同一可信内核，分别服务个人卖家与实体门店。

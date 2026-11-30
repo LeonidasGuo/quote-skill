@@ -5,12 +5,41 @@
     "updated": "2026-11-27"
   },
   "models": {
+"星环 X9": {
+  "aliases": ["星环X9", "X9", "xinghuan x9"],
+  "conditions": {
+    "仅拆未激活": {
+      "buyLow": 900,
+      "buyHigh": 1000,
+      "profitRef": 130,
+      "risk": "虚构演示型号；需核实未激活状态与演示配件清单。"
+    },
+    "靓机": {
+      "buyLow": 720,
+      "buyHigh": 820,
+      "profitRef": 110,
+      "risk": "虚构演示型号；重点核对屏幕、边框与表带磨损描述。"
+    },
+    "小花": {
+      "buyLow": 555,
+      "buyHigh": 655,
+      "profitRef": 95,
+      "risk": "虚构演示型号；需确认明显使用痕迹及各项功能正常。"
+    },
+    "大花": {
+      "buyLow": 333,
+      "buyHigh": 433,
+      "profitRef": 75,
+      "risk": "虚构演示型号；重度磨损，须逐项复核功能后再评估。"
+    }
+  }
+},
     "华为 WATCH GT 5": {
       "aliases": ["GT5", "华为GT5", "watch gt 5"],
       "conditions": {
         "仅拆未激活": { "buyLow": 850, "buyHigh": 950, "profitRef": 120, "risk": "需核实未激活状态、配件与购买凭证齐全。" },
         "靓机": { "buyLow": 700, "buyHigh": 800, "profitRef": 110, "risk": "检查屏幕细微划痕与表带磨损。" },
-        "小花": { "buyLow": 550, "buyHigh": 650, "profitRef": 100, "risk": "有明显使用痕迹，重点看边框磕碰与电池健康。" },
+        "小花": { "buyLow": 550, "buyHigh": 650, "profitRef": 100, "risk": "有明显使用痕迹，重点看边框磕碰与功能状态。" },
         "大花": { "buyLow": 380, "buyHigh": 480, "profitRef": 90, "risk": "重度磨损，需逐项确认功能正常再收。" }
       }
     },
